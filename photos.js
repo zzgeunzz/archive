@@ -5,7 +5,7 @@
 const SITE = {
   title: "Archive",
   subtitle: "소소한 기록들",
-  footer: "© 박근태 · Shot on Panasonic TZ99 · qnp1985@naver.com",
+  footer: "© 박근태 · Shot on Panasonic TZ99",
 
   // 첫 화면에 크게 보일 대표 사진 (photos 폴더에 넣은 파일 이름)
   mainPhoto: "photos/main.jpg",
@@ -22,9 +22,9 @@ const TRIPS = [
   {
     id: "GW",
     name: "강원도",
-    date: "2026.11",
-    place: "강원도",
-    description: "2박3일.",
+    date: "26. 11. 20. ~ 22.",
+    place: "7번국도, 강릉, 속초",
+    description: "2박 3일간의 기록.",
   },
 ];
 
@@ -47,15 +47,29 @@ const PHOTOS = [
      아래 내용은 예시입니다. 내 사진/글로 바꾸거나 지우세요. */
   {
     files: [
-      "photos/gw-01.jpg",
-      "photos/gw-02.jpg",
-      "photos/gw-03.jpg",
+      "photos/GW-01.jpg",
+      "photos/GW-02.jpg",
+      "photos/GW-03.jpg",
     ],
     trip: "GW",
-    title: "강릉 어느 식당에서",
-    date: "2026-11-01",
-    place: "강릉",
-    comment: "여기에 이 식당에 대한 코멘트를 적어요.\n사진 세 장이 한 칸에 묶여서 보입니다.",
+    title: "7번국도 출발 전",
+    date: "26-11-20",
+    place: "포항 월포해수욕장",
+    comment: "7번국도 출발 전.\n출발 전 숨고르기.",
+  },
+
+  {
+    files: [
+      "photos/GW-04.jpg",
+      "photos/GW-05.jpg",
+      "photos/GW-06.jpg",
+      "photos/GW-07.jpg",
+    ],
+    trip: "GW",
+    title: "뷰 지리노",
+    date: "26-11-20",
+    place: "망양휴게소",
+    comment: "오징어냄새 어떻게 참노.",
   },
 
   /* ===== 예시 2) 사진 1장 + 코멘트 ===== */
