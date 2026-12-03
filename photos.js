@@ -47,9 +47,9 @@ const PHOTOS = [
      아래 내용은 예시입니다. 내 사진/글로 바꾸거나 지우세요. */
   {
     files: [
-      "photos/GW-01.jpg",
-      "photos/GW-02.jpg",
-      "photos/GW-03.jpg",
+      "photos/GW-01.JPG",
+      "photos/GW-02.JPG",
+      "photos/GW-03.JPG",
     ],
     trip: "GW",
     title: "7번국도 출발 전",
@@ -60,10 +60,10 @@ const PHOTOS = [
 
   {
     files: [
-      "photos/GW-04.jpg",
-      "photos/GW-05.jpg",
-      "photos/GW-06.jpg",
-      "photos/GW-07.jpg",
+      "photos/GW-04.JPG",
+      "photos/GW-05.JPG",
+      "photos/GW-06.JPG",
+      "photos/GW-07.JPG",
     ],
     trip: "GW",
     title: "뷰 지리노",
@@ -74,7 +74,7 @@ const PHOTOS = [
 
   /* ===== 예시 2) 사진 1장 + 코멘트 ===== */
   {
-    file: "photos/GW-08.jpg",
+    file: "photos/GW-08.JPG",
     trip: "GW",
     title: "-",
     date: "2026-11-20",
