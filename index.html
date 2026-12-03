@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Travel Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1 id="siteTitle"></h1>
+    <p id="siteSubtitle"></p>
+  </header>
+
+  <!-- 첫 화면: 대표 사진 -->
+  <section id="landing" class="landing">
+    <button id="mainBtn" class="main-photo" aria-label="갤러리 들어가기">
+      <img id="mainImg" alt="">
+    </button>
+    <p id="mainHint" class="main-hint">사진을 누르면 들어갑니다</p>
+  </section>
+
+  <!-- 갤러리 화면 -->
+  <section id="galleryView" hidden>
+    <div class="crumb"><button id="backBtn" class="back">&#8592; 처음으로</button></div>
+    <nav id="tripNav" class="trip-nav" aria-label="여행 선택"></nav>
+    <p id="tripDesc" class="trip-desc"></p>
+
+    <main>
+      <section id="grid" class="grid" aria-live="polite"></section>
+      <p id="empty" class="empty" hidden>아직 올린 사진이 없어요.</p>
+    </main>
+  </section>
+
+  <footer id="siteFooter" class="footer"></footer>
+
+  <!-- 사진 크게 보기 -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="사진 보기">
+    <button class="lb-close" id="lbClose" aria-label="닫기">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="이전 사진">&#8249;</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="다음 사진">&#8250;</button>
+
+    <div class="lb-body">
+      <div class="lb-stage" id="lbStage">
+        <div class="lb-imgwrap" id="lbWrap"><img id="lbImg" alt=""></div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+      </div>
+      <aside class="lb-info">
+        <p class="lb-count" id="lbCount"></p>
+        <h2 id="lbTitle"></h2>
+        <p class="lb-meta" id="lbMeta"></p>
+        <p class="lb-comment" id="lbComment"></p>
+        <div class="lb-actions">
+          <a id="lbJpg" class="btn" download>JPG 다운로드</a>
+          <a id="lbRaw" class="btn btn-ghost" target="_blank" rel="noopener" hidden>RAW 다운로드</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="photos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
