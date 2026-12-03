@@ -74,11 +74,11 @@ const PHOTOS = [
 
   /* ===== 예시 2) 사진 1장 + 코멘트 ===== */
   {
-    file: "photos/gw-04.jpg",
+    file: "photos/GW-08.jpg",
     trip: "GW",
-    title: "바다",
-    date: "2026-11-02",
-    place: "강릉",
-    comment: "한 장짜리는 file 로 씁니다.",
+    title: "-",
+    date: "2026-11-20",
+    place: "-",
+    comment: "-.",
   },
 ];
